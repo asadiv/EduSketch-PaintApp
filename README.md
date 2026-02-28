@@ -1,6 +1,8 @@
 # 🎨 EduSketch – Simple Drawing App (PySide6)
 
-## Downlaod desktop app: sha256:ade4d1d9fc27fd478ae0fe407670256bf0e6f012a767cb5647d07e0d19ba2444
+## 📥 Download
+You can download the latest version here:
+[Download EduSketch (.exe)](https://github.com/yourusername/EduSketch/releases/download/v1.0.0/EduSketch.exe)
 
 EduSketch is a lightweight desktop drawing application built using PySide6 (Qt for Python). It provides a clean canvas where users can draw using a brush tool and save their artwork as an image file.
 
